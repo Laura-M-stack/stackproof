@@ -43,7 +43,7 @@ export default function Certificate({ proof, state, note, tag }: Props) {
         <Seal />
         <div>
           <div className="cert__eyebrow">STACKPROOF</div>
-          <h3 className="cert__title">{t.cert.title}</h3>
+          <h2 className="cert__title">{t.cert.title}</h2>
         </div>
       </header>
 
