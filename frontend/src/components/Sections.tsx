@@ -101,11 +101,17 @@ export function Faq() {
 }
 
 export function Footer() {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
+  const sitio = `https://laura-moyano-web.pages.dev/${lang}?utm_source=demo&utm_medium=pie&utm_campaign=stackproof`;
   return (
     <footer className="ftr">
       <div className="wrap ftr__row">
-        <span>{t.footer.made}</span>
+        <span>
+          {t.footer.made}{" "}
+          <a href={sitio} target="_blank" rel="noreferrer">
+            Laura Moyano
+          </a>
+        </span>
         <span className="ftr__links">
           <a href={REPO_URL} target="_blank" rel="noreferrer">
             {t.footer.code}

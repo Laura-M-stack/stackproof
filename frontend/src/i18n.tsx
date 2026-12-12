@@ -113,7 +113,7 @@ const en = {
       { q: "Why does the repository have a smart contract?", a: "It is a separate experiment with an on-chain version of the idea. This page does not use it." },
     ],
   },
-  footer: { made: "Portfolio demo by Laura Moyano", code: "Source code", top: "Back to top" },
+  footer: { made: "Portfolio demo by", code: "Source code", top: "Back to top" },
 };
 
 export type Dict = typeof en;
@@ -230,7 +230,7 @@ const es: Dict = {
       { q: "¿Por qué el repositorio tiene un contrato?", a: "Es un experimento aparte con una versión on-chain de la idea. Esta página no lo usa." },
     ],
   },
-  footer: { made: "Demo de portfolio de Laura Moyano", code: "Código fuente", top: "Volver arriba" },
+  footer: { made: "Demo de portfolio de", code: "Código fuente", top: "Volver arriba" },
 };
 
 const DICTS: Record<Lang, Dict> = { en, es };
