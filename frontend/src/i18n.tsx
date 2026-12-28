@@ -214,7 +214,7 @@ const es: Dict = {
     ],
     limitsTitle: "Límites",
     limits: [
-      "Prueba el control de una clave en un momento dado, no quién es la persona.",
+      "Demuestra el control de una clave en un momento dado, no quién es la persona.",
       "No se guarda nada en la cadena: no hay registro público ni revocación.",
       "Solo wallets comunes (EOA). Las wallets de contrato necesitan una comprobación on-chain (ERC-1271).",
     ],
